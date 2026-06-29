@@ -1,0 +1,14 @@
+{
+  "AIBountyJudge": {
+    "name": "AIBountyJudge",
+    "address": "0xd5cf967071e8a85073723866a0dcecb056144e97",
+    "deployTx": "0xcf4e020b9d38f8e1e5db97b0675643d8309f48cd682d2db2c963e7ed470e374d",
+    "block": 39034414
+  },
+  "RitualHiddenBountyJudge": {
+    "name": "RitualHiddenBountyJudge",
+    "address": "0x2e0fd754ab6adfb1845da2a5bdaa8cde024c0c9c",
+    "deployTx": "0x233231b72afc59c0db4778d5f7be20f07c131f650820812e72d14458638bbcc2",
+    "block": 39034429
+  }
+}

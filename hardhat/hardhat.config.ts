@@ -7,6 +7,12 @@ export default defineConfig({
     profiles: {
       default: {
         version: "0.8.24",
+        settings: {
+          // RitualHiddenBountyJudge assembles the full 30-field LLM precompile
+          // request on-chain; viaIR + optimizer keep it under the stack limit.
+          optimizer: { enabled: true, runs: 200 },
+          viaIR: true,
+        },
       },
       production: {
         version: "0.8.24",
